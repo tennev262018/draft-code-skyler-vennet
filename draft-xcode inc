@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Peer-to-Peer Sharing & Cryptocurrencies</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #38bdf8;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #38bdf8;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    nav button {
+      background: none;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+      padding: 8px 14px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    nav button:hover {
+      background: #38bdf8;
+      color: #020617;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      display: none;
+      animation: fadeIn 0.4s ease-in-out;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      color: #7dd3fc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+      margin-top: 60px;
+      font-size: 0.9em;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Peer-to-Peer Sharing</h1>
+  <p>Decentralization, Cryptocurrencies, and the Future of Exchange</p>
+  <nav>
+    <button onclick="showSection('intro')">Introduction</button>
+    <button onclick="showSection('p2p')">Peer-to-Peer</button>
+    <button onclick="showSection('crypto')">Cryptocurrencies</button>
+    <button onclick="showSection('future')">Future</button>
+  </nav>
+</header>
+
+<main>
+
+  <section id="intro" class="active">
+    <h2>Introduction</h2>
+    <p>
+      Peer-to-peer (P2P) sharing represents a fundamental shift in how humans
+      exchange value, information, and resources. Instead of relying on central
+      authorities, P2P systems allow individuals to interact directly with one
+      another using distributed networks.
+    </p>
+    <p>
+      Cryptocurrencies are one of the most prominent real-world applications
+      of peer-to-peer architecture, enabling digital value transfer without
+      traditional financial intermediaries.
+    </p>
+  </section>
+
+  <section id="p2p">
+    <h2>What Is Peer-to-Peer Sharing?</h2>
+    <p>
+      Peer-to-peer sh
